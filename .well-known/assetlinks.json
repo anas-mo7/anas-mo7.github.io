@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.anasmo7.bina",
+    "sha256_cert_fingerprints": ["18:F2:B1:D2:8D:79:C3:A0:9B:A6:D2:3D:05:D1:FD:82:75:C7:05:91:70:BA:C6:92:00:F9:5A:75:87:F3:7E:FF"]
+  }
+}]
